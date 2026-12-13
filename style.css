@@ -1,0 +1,26 @@
+:root { --bg:#e89ad1; --ink:#17233c; --card:#fff; --accent:#824ecc; --line:#c9d5ec; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.7; }
+a { color: var(--accent); }
+nav { position: sticky; top: 0; display: flex; justify-content: center; gap: 24px; padding: 12px; background: var(--card); border-bottom: 1px solid var(--line); }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 960px; margin: auto; padding: 0 20px; }
+section { padding: 48px 0; scroll-margin-top: 56px; }
+h1 { font-size: 3rem; }
+h2 { margin-bottom: 20px; }
+.timeline { list-style: none; border-left: 3px solid var(--accent); }
+.timeline li { position: relative; padding: 0 0 24px 24px; }
+.timeline li::before { content: ""; position: absolute; left: -9px; top: 7px; width: 15px; height: 15px; border-radius: 50%; background: var(--accent); }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.cards article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; transition: transform .25s, box-shadow .25s; }
+.cards article:hover { transform: translateY(-6px); box-shadow: 0 10px 24px rgba(23,35,60,.15); }
+
+/* 手機版 */
+@media (max-width: 599px) {
+  nav { gap: 16px; font-size: .9rem; }
+  h1 { font-size: 2.2rem; }
+  section { padding: 32px 0; }
+  .cards { grid-template-columns: 1fr; }
+}
