@@ -1,4 +1,4 @@
-:root { --bg:#e89ad1; --ink:#17233c; --card:#fff; --accent:#824ecc; --line:#c9d5ec; }
+:root { --bg:#e89ad1; --ink:#17233c; --card:#fff; --accent:#cc4e85; --line:#c9d5ec; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body { background: var(--bg); color: var(--ink); font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.7; }
